@@ -1,0 +1,9 @@
+{
+  "window_minutes": 10,
+  "ssh_failures": 5,
+  "ssh_spray_users": 4,
+  "login_failures": 8,
+  "not_found": 15,
+  "login_paths": ["/login", "/api/login"],
+  "ignore_ips": ["192.0.2.5"]
+}
